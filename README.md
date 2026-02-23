@@ -1,7 +1,7 @@
 # Data exploration one-page reference
 
 ## External references
-https://machinelearningmastery.com/data-preparation-techniques-for-machine-learning/ 
+https://machinelearningmastery.com/data-preparation-techniques-for-machine-learning/
 https://www.kdnuggets.com/2021/10/four-basic-steps-data-preparation.html
 
 ## Data exploration issues
